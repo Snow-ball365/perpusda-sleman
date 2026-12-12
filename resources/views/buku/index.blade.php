@@ -1,0 +1,23 @@
+<x-layout>
+    <main class="min-h-[calc(100vh-4.5rem)] bg-slate-50">
+        <div class="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+            <header class="mb-10 max-w-2xl">
+                <h1 class="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">Ini adalah buku</h1>
+                <p class="mt-3 text-base leading-7 text-slate-600">Jelajahi koleksi buku pilihan kami di Perpusda Sleman</p>
+                <div aria-hidden="true" class="mt-6 h-1 w-16 rounded-full bg-gradient-to-r from-sky-600 to-sky-300"></div>
+                <a href="{{ route('buku.create') }}" class="mt-6 inline-block rounded-md bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-700">Tambah Buku</a>
+            </header>
+
+            <div class="mb-6 flex items-center justify-between gap-4">
+                <h2 class="text-lg font-semibold tracking-tight text-slate-900">Buku Terbaru</h2>
+                <a href="{{ route('buku') }}" class="text-sm font-medium text-sky-600 hover:text-sky-500">Lihat Semua</a>
+            </div>
+
+            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                @foreach ($bukuList as $buku)
+                    <x-card :buku="$buku" />
+                @endforeach
+            </div>
+        </div>
+    </main>
+</x-layout>

@@ -8,7 +8,6 @@
                 <a href="{{ route('buku.create') }}" class="mt-6 inline-block rounded-md bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-700">Tambah Buku</a>
             </header>
 
-            {{-- Form pencarian dan filter --}}
             <form method="GET" action="{{ route('buku') }}" novalidate
                 class="mb-8 rounded-2xl border border-sky-100 bg-white p-5 shadow-sm shadow-slate-900/5 sm:p-6">
                 <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12">

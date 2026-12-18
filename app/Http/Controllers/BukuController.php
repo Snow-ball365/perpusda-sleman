@@ -174,7 +174,6 @@ class BukuController extends Controller
     {
         $hargaMax = ['nullable', 'integer', 'min:0', 'max:'.self::HARGA_MAKSIMUM];
 
-        // Bandingkan dengan harga_min hanya jika harga_min berisi bilangan bulat.
         if (is_string($min = $request->query('harga_min')) && filter_var($min, FILTER_VALIDATE_INT) !== false) {
             $hargaMax[] = 'gte:harga_min';
         }
